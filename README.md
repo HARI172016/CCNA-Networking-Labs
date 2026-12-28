@@ -2,7 +2,7 @@
 
 Welcome to my networking portfolio!
 
-I'm a CCNA-certified networking enthusiast interested in network engineering, troubleshooting, and infrastructure. This repository showcases my hands-on practice and learning through networking labs using GNS3, Cisco Packet Tracer, and Wireshark.
+I have completed CCNA training and I'm interested in network engineering, troubleshooting, and infrastructure. This repository showcases my hands-on practice and learning through networking labs using GNS3, Cisco Packet Tracer, Wireshark, and real Cisco hardware.
 
 ## Technical Skills
 
@@ -16,15 +16,18 @@ I'm a CCNA-certified networking enthusiast interested in network engineering, tr
 
 ## Networking Labs
 
-Here are some of the practical labs I'm working on:
+### Completed
 
-1. VLAN Configuration
-2. DHCP Configuration
-3. Static Routing
-4. OSPF Routing
-5. BGP Routing
-6. SSH Secure Device Management
-7. Wireshark Packet Analysis
+1. [Inter-VLAN Routing Using SVIs](inter-vlan-routing-svi/) - two VLANs routed by a Cisco Layer 3 switch
+
+### Coming next
+
+- DHCP Configuration
+- Static Routing
+- OSPF Routing
+- BGP Routing
+- SSH Secure Device Management
+- Wireshark Packet Analysis
 
 ## Tools & Technologies
 
